@@ -18,3 +18,4 @@ notes = [float(x.replace(",", ".")) for x in texte.split()]
 moyenne = calculer_moyenne(notes)
 mention = obtenir_mention(moyenne)
 print(f"Moyenne : {moyenne:.2f}/20 - Mention : {mention}")
+print("Fin du Programme)
