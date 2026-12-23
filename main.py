@@ -1,3 +1,4 @@
+# TP CN3 GitHub - Calculateur de moyenne
 def calculer_moyenne(notes):
     return sum(notes) / len(notes)
 
